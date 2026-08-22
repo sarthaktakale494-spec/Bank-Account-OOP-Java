@@ -1,14 +1,11 @@
 import java.util.ArrayList;
 import java.util.Scanner;
-
-// Interface
 interface Transaction
 {
     void deposit(double amount);
     void withdraw(double amount);
 }
 
-// Parent Class
 abstract class BankAccount implements Transaction
 {
     private String accountHolder;
@@ -40,7 +37,6 @@ abstract class BankAccount implements Transaction
         System.out.println("Balance: " + balance);
     }
 }
-// Child Class 1
 class SavingsAccount extends BankAccount
 {
     SavingsAccount(String accountHolder, long accountNumber, double balance)
@@ -77,8 +73,6 @@ class SavingsAccount extends BankAccount
     }
 }
 
-
-// Child Class 2
 class CurrentAccount extends BankAccount
 {
     CurrentAccount(String accountHolder, long accountNumber, double balance)

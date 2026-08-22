@@ -1,29 +1,31 @@
-# Bank Account Management System
+# Bank Management System
 
-A simple Java console-based application for managing basic bank account operations.
+## Project Description
+A Java-based Bank Management System developed using Core Java concepts.
+
+## Concepts Used
+- OOP
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Abstraction
+- Interface
+- Exception Handling
+- Collection Framework (ArrayList)
+- Loops and Switch Case
 
 ## Features
-
-- Create and manage a bank account
-- Deposit money
-- Withdraw money
-- Check account balance
-- Display account details
-
-## Technologies Used
-
-- Java
-- Object-Oriented Programming (OOP)
-
-## Project Structure
-
-- `Main.java` - Main program and user interaction
-- `BankAccount.java` - Handles bank account operations
+- Create Savings Account
+- Create Current Account
+- Deposit Money
+- Withdraw Money
+- Display All Accounts
+- Exception Handling for Invalid Transactions
 
 ## Output
+[Here we will add the output screenshots]
 
-The output screenshot of the project is available in this repository.
-
-## Author
-
-Sarthak Takale
+## How to Run
+1. Compile the Java program.
+2. Run the Main class.
+3. Select an option from the menu.
